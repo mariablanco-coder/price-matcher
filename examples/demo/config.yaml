@@ -1,0 +1,45 @@
+# Offline demo: three fictional stores read from local files.
+# Run from the repository root:  python -m pricematcher examples/demo/config.yaml
+
+brands: [AEROX, BRAVA, CORVUS, KAIRO]
+
+matching:
+  threshold: 82
+  extra_stopwords: [racket, signature]
+
+own_catalogue:
+  name: My Store
+  type: csv
+  path: examples/demo/my_catalogue.csv
+
+competitors:
+  # Shopify store: reads the public products.json endpoint (here, local copies)
+  - name: Store A
+    type: shopify
+    url_template: "file:examples/demo/store_a/page{page}.json"
+
+  # HTML listing with every brand mixed: brand detected from the product name
+  - name: Store B
+    type: html
+    url_template: "file:examples/demo/store_b/page{page}.html"
+    selectors:
+      item: article.product-card
+      name: h3.product-title a
+      price: .price
+      old_price: .old-price
+      url: h3.product-title a
+      image: img
+      out_of_stock: .out-of-stock
+
+  # HTML listing per brand, where page 2 is "filler" from other brands
+  - name: Store C
+    type: html
+    url_template: "file:examples/demo/store_c/{brand}-{page}.html"
+    per_brand: [AEROX, BRAVA, CORVUS, KAIRO]
+    selectors:
+      item: article.product-card
+      name: h3.product-title a
+      price: .price
+      url: h3.product-title a
+
+output: demo_report.xlsx

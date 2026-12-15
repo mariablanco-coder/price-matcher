@@ -1,0 +1,44 @@
+# Copy this file to config.yaml and adapt it to your stores.
+# config.yaml is in .gitignore: your list of competitors stays private.
+
+# Brands to compare (products of other brands are ignored)
+brands: [BRAND ONE, BRAND TWO]
+
+matching:
+  threshold: 82            # 0-100. Higher = fewer but safer name matches
+  extra_stopwords: []      # generic words of your sector that add noise to names
+
+network:
+  delay_seconds: 2         # minimum wait between requests to the same store
+  respect_robots: true     # follow robots.txt rules and Crawl-delay
+
+# Your own prices
+own_catalogue:
+  name: My Store
+  type: csv                # columns: brand, name, price, [ean], [url]
+  path: my_catalogue.csv
+
+competitors:
+  # Any Shopify store (public /products.json endpoint)
+  - name: Shopify Store
+    type: shopify
+    base_url: https://shop.example.com
+    collection: all
+    brand_aliases:         # optional: how this store spells some brands
+      BRANDONE: BRAND ONE
+
+  # Any store with an HTML listing, described with CSS selectors
+  - name: Another Store
+    type: html
+    url_template: "https://another.example.com/category/{brand}?page={page}"
+    per_brand: [BRAND ONE, BRAND TWO]   # one listing per brand; remove for mixed listings
+    selectors:
+      item: .product-item
+      name: .product-name a
+      price: .price
+      old_price: .old-price
+      url: .product-name a
+      image: img
+      out_of_stock: .label-out-of-stock
+
+output: prices.xlsx

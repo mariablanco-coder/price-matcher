@@ -1,0 +1,67 @@
+{
+ "products": [
+  {
+   "id": 6,
+   "title": "Kairo Zen Carbon 2026",
+   "handle": "kairo-zen-carbon-2026",
+   "vendor": "Kairo",
+   "body_html": "<p>Fictional product for the demo.</p>",
+   "variants": [
+    {
+     "price": "149.00",
+     "compare_at_price": "159.00",
+     "barcode": null,
+     "sku": "SKU-6",
+     "available": false
+    }
+   ],
+   "images": [
+    {
+     "src": "https://example.com/img/6.jpg"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Corvus Atlas 11 2025",
+   "handle": "corvus-atlas-11-2025",
+   "vendor": "Corvus",
+   "body_html": "<p>Fictional product for the demo.</p>",
+   "variants": [
+    {
+     "price": "109.00",
+     "compare_at_price": null,
+     "barcode": null,
+     "sku": "SKU-7",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://example.com/img/7.jpg"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "title": "Otherbrand Flash 2026",
+   "handle": "otherbrand-flash-2026",
+   "vendor": "Otherbrand",
+   "body_html": "<p>Fictional product for the demo.</p>",
+   "variants": [
+    {
+     "price": "99.00",
+     "compare_at_price": null,
+     "barcode": null,
+     "sku": "SKU-8",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://example.com/img/8.jpg"
+    }
+   ]
+  }
+ ]
+}

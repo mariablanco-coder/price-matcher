@@ -1,0 +1,109 @@
+{
+ "products": [
+  {
+   "id": 1,
+   "title": "Aerox Vortex 3 Racket 2026",
+   "handle": "aerox-vortex-3-racket-2026",
+   "vendor": "Aerox",
+   "body_html": "<p>Fictional product for the demo.</p>",
+   "variants": [
+    {
+     "price": "179.95",
+     "compare_at_price": "199.95",
+     "barcode": "8400000000017",
+     "sku": "SKU-1",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://example.com/img/1.jpg"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Aerox Vortex 4 2026",
+   "handle": "aerox-vortex-4-2026",
+   "vendor": "Aerox",
+   "body_html": "<p>Fictional product for the demo.</p>",
+   "variants": [
+    {
+     "price": "214.00",
+     "compare_at_price": null,
+     "barcode": null,
+     "sku": "SKU-2",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://example.com/img/2.jpg"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Brava Nova Pro 26",
+   "handle": "brava-nova-pro-26",
+   "vendor": "Brava",
+   "body_html": "<p>Fictional product for the demo.</p>",
+   "variants": [
+    {
+     "price": "239.00",
+     "compare_at_price": null,
+     "barcode": "8400000000031",
+     "sku": "SKU-3",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://example.com/img/3.jpg"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Brava Strike 3.0 2025",
+   "handle": "brava-strike-3.0-2025",
+   "vendor": "Brava",
+   "body_html": "<p>Fictional product for the demo.</p>",
+   "variants": [
+    {
+     "price": "109.95",
+     "compare_at_price": null,
+     "barcode": null,
+     "sku": "SKU-4",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://example.com/img/4.jpg"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Corvus Shadow Elite 2026",
+   "handle": "corvus-shadow-elite-2026",
+   "vendor": "store-a.myshopify.com",
+   "body_html": "<p>Fictional product for the demo.</p>",
+   "variants": [
+    {
+     "price": "289.95",
+     "compare_at_price": null,
+     "barcode": "8400000000048",
+     "sku": "SKU-5",
+     "available": true
+    }
+   ],
+   "images": [
+    {
+     "src": "https://example.com/img/5.jpg"
+    }
+   ]
+  }
+ ]
+}
